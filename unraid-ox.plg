@@ -3,10 +3,10 @@
   <!ENTITY name       "unraid-ox">
   <!ENTITY title      "ox">
   <!ENTITY author     "dtomlinson">
-  <!ENTITY version    "2026.11.01">
-  <!ENTITY upstream   "0.7.7">
-  <!ENTITY package    "unraid-ox-0.7.7-x86_64-2026.11.01">
-  <!ENTITY sha256     "b68a7ba1d26686eb97921ee9bc206af802f299bcb0ce5f982bad8cdcc4b601a4">
+  <!ENTITY version    "2026.12.14">
+  <!ENTITY upstream   "0.8.0">
+  <!ENTITY package    "unraid-ox-0.8.0-x86_64-2026.12.14">
+  <!ENTITY sha256     "b60f7d41232f554c51dc506bee1b10a34e10a40261971760a20072679b6c7443">
   <!ENTITY gitURL     "https://github.com/dtomlinson91/&name;">
   <!ENTITY pluginURL  "&gitURL;/raw/main/&name;.plg">
   <!ENTITY packageURL "&gitURL;/releases/download/&version;/&package;.txz">
@@ -15,6 +15,9 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" support="&gitURL;" min="6.8.3">
 
 <CHANGES>
+### 2026.12.14
+- ox 0.8.0
+
 ### 2026.11.01
 - ox 0.7.7
 
